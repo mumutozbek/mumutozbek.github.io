@@ -136,3 +136,6 @@ nav{display:grid;gap:var(--gap);margin-top:calc(1.6 * var(--gap))}
     .research:hover,.tool:hover{background:var(--surface)}
   }
 }
+
+.app #web{border-radius:0;box-shadow:none}
+.app .about{background:var(--card);min-height:3rem;padding-block:.77rem;box-shadow:none;border-top:var(--line);font-size:.96rem}

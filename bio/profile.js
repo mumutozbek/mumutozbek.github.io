@@ -16,6 +16,7 @@
     lang.setAttribute('aria-label', turkish ? 'EN · English' : 'TR · Türkçe');
     share.setAttribute('aria-label', turkish ? 'Bu sayfayı paylaş' : 'Share this page');
     byId('web').href = 'https://dalkoy.pages.dev/?lang=' + locale;
+    byId('about-dal').href = '../dal/' + (turkish ? 'tr/' : '') + (location.protocol === 'file:' ? 'index.html' : '');
     byId('status').textContent = '';
   }
   setLanguage(/^tr(-|$)/i.test(preferred));

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; connect-src 'none'">
+  <title>Dal | Free family tree app and interactive village</title>
+  <meta name="description" content="Build a family tree on your iPhone or in your browser. Give each relative a home, trace relationships and make family cards. Try Dal in English or Turkish.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#f8f6ef">
+  <meta name="apple-itunes-app" content="app-id=6851340900">
+  <link rel="canonical" href="https://mumutozbek.github.io/dal/">
+  <link rel="alternate" hreflang="en" href="https://mumutozbek.github.io/dal/">
+  <link rel="alternate" hreflang="tr" href="https://mumutozbek.github.io/dal/tr/">
+  <link rel="alternate" hreflang="x-default" href="https://mumutozbek.github.io/dal/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dal | Free family tree app and interactive village">
+  <meta property="og:description" content="Build a family tree on your iPhone or in your browser. Give each relative a home, trace relationships and make family cards. Try Dal in English or Turkish.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Dal">
+  <meta property="og:url" content="https://mumutozbek.github.io/dal/">
+  <meta property="og:image" content="https://mumutozbek.github.io/dal/art/share-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dal, a family tree with a home for every relative">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../bio/dal.png">
+  <link rel="stylesheet" href="dal.css">
+  <script defer src="dal.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="width">
+    <div class="logo"><img src="../bio/dal.png" alt="" width="44" height="44">Dal</div>
+    <nav>
+      <a href="#tour">How it works</a>
+      <a class="help" href="https://dalkoy.pages.dev/kullanim?lang=en">Help</a>
+      <a class="lang" href="tr/" hreflang="tr" lang="tr"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-language" > <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M9 6.371c0 4.418 -2.239 6.629 -5 6.629" /> <path d="M4 6.371h7" /> <path d="M5 9c0 2.144 2.252 3.908 6 4" /> <path d="M12 20l4 -9l4 9" /> <path d="M19.1 18h-6.2" /> <path d="M6.694 3l.793 .582" /> </svg>Türkçe</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero width">
+      <div class="intro">
+        <h1>Your family tree,<br>house by house.</h1>
+        <p>Give each relative a home. Tap a door to see how you’re related. Try Dal for free.</p>
+        <div class="actions">
+          <a class="download" href="https://apps.apple.com/app/apple-store/id6851340900?pt=129221682&amp;ct=dal_web&amp;mt=8"><img alt="Download on the App Store" src="../bio/app-store-en.svg" width="120" height="40"></a>
+          <a class="web" href="https://dalkoy.pages.dev/?lang=en">Open in browser<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-up-right" > <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></a>
+        </div>
+      </div>
+      <div class="scene">
+        <div class="picture">
+          <img class="day" fetchpriority="high" src="art/kopru-gun.webp" alt="Dal’s village with a footbridge, a fountain and two cottages" width="1064" height="760">
+          <img class="night" src="art/kopru-gece.webp" alt="" width="1064" height="760" loading="lazy">
+        </div>
+        <img class="group" src="art/group.webp" alt="Dal’s animal characters on the village green" width="940" height="496" fetchpriority="high">
+        <button id="light" type="button" aria-label="Night view" title="Night view" aria-pressed="false" hidden><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-moon" > <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" /> </svg><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-sun" > <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" /> <path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7" /> </svg></button>
+      </div>
+    </section>
+    <section id="mail" class="width" hidden>
+      <div class="question">
+        <div class="eyebrow"><img width="40" height="40" loading="lazy" src="art/mektup.webp" alt="">A round of Family Mail</div>
+        <h2>Whose house gets the letter?</h2>
+        <p>It’s for my mother’s sister.</p>
+      </div>
+      <div class="choice">
+        <div class="houses">
+          <button type="button" data-answer="0" data-reply="A cousin is the child of an aunt or uncle. Try the other house."><img src="art/ev-0.webp" alt="" width="528" height="528" loading="lazy"><span>My cousin</span></button>
+          <button type="button" data-answer="1" data-reply="Delivered! My mother’s sister is my aunt."><img src="art/ev-2.webp" alt="" width="528" height="528" loading="lazy"><span>My aunt</span></button>
+        </div>
+        <div class="feedback"><p role="status" id="reply"></p><button id="again" type="button" hidden>Try again</button></div>
+      </div>
+    </section>
+    <section id="tour" class="width">
+      <div class="notes">
+        <h2>A look inside Dal</h2>
+        <div class="step"><h3><button type="button" aria-controls="shot-village" aria-pressed="true" disabled>Tap a house<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-right" > <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M9 6l6 6l-6 6" /> </svg></button></h3><p>Each person you add gets a home. Tap one to see how you’re related, then turn on the lights at dusk.</p></div>
+<div class="step"><h3><button type="button" aria-controls="shot-tree" aria-pressed="false" disabled>Start with yourself<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-right" > <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M9 6l6 6l-6 6" /> </svg></button></h3><p>Add the relatives you know. Follow either side of your family, one generation at a time.</p></div>
+<div class="step"><h3><button type="button" aria-controls="shot-card" aria-pressed="false" disabled>Make a family card<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-right" > <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M9 6l6 6l-6 6" /> </svg></button></h3><p>Save a card that shows the steps between you and a relative. You can hide names before sharing.</p></div>
+      </div>
+      <figure>
+        <div class="screen"><img id="shot-village" width="550" height="1195" src="art/en-01-village.webp" alt="Houses in the example village with a name at each door" loading="lazy">
+<img id="shot-tree" width="550" height="1195" src="art/en-02-tree.webp" alt="The example family tree showing two branches above the starting person" loading="lazy" hidden>
+<img id="shot-card" width="550" height="1195" src="art/en-03-card-3.webp" alt="A sample card linking a grandchild to their maternal grandmother" loading="lazy" hidden></div>
+        <figcaption>Example family · iPhone</figcaption>
+      </figure>
+    </section>
+    <section class="faq width">
+      <h2>Before you start</h2>
+      <div><details><summary>Can I try Dal without an account?<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-down" > <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>Yes. Explore the example village first. On iPhone you can also start a tree that stays on your phone. Save a backup before deleting the app.</p></details>
+<details><summary>Can my family add their own branches?<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-down" > <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>Yes. Sign in and create a private invitation for a relative you trust. Send it only to that person. Sharing this page never grants access to your family tree.</p></details>
+<details><summary>Does Dal search public records?<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-down" > <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>No. You build the tree from what you and your family know. Dal shows how the people you add are connected.</p></details>
+<details><summary>Where can I use Dal?<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-down" > <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>Download Dal for iPhone with iOS 17 or later. On Android or a computer, use the browser link above. Both English and Turkish are available.</p></details>
+<details><summary>How much does it cost?<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-down" > <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M6 9l6 6l6 -6" /> </svg></summary><p>Dal is free. The iPhone app has no ads, subscriptions or in-app purchases.</p></details></div>
+    </section>
+  </main>
+  <footer class="width">
+    <div>Made by <a href="../bio/">Mustafa Umut Özbek</a></div>
+    <div><a href="https://dalkoy.pages.dev/kullanim?lang=en">Help</a><a href="https://dalkoy.pages.dev/gizlilik?lang=en">Privacy</a></div>
+    <p class="credits">Apple, the Apple logo and iPhone are trademarks of Apple Inc. App Store is a service mark of Apple Inc. IOS is a trademark of Cisco in the U.S. and other countries, used under license.</p>
+  </footer>
+</body>
+</html>
