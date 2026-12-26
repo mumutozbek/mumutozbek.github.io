@@ -83,7 +83,7 @@ nav{display:grid;gap:var(--gap);margin-top:calc(1.6 * var(--gap))}
 .portfolio p{margin-top:.45rem;max-width:16rem;font-size:clamp(.86rem,3.69vw,.96rem);line-height:1.33;color:#eef5ff;font-weight:500;text-shadow:0 1px 3px #0e2336}
 .open{flex:none;display:grid;place-content:center;border-radius:100%;width:2.33rem;height:2.33rem;align-self:flex-start;background:#112c40c9;border:1px solid #ffffff70}
 .open svg{width:1.21rem;height:auto}
-.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--gap)}
+
 .social{background:var(--card);border:var(--line);border-radius:1.2rem;padding:.94rem 1rem;min-height:4.15rem;font-size:1.04rem}
 .social>svg:first-child{width:1.67rem;height:auto}
 .social .icon-tabler-brand-linkedin{color:var(--blue)}
@@ -106,7 +106,7 @@ nav{display:grid;gap:var(--gap);margin-top:calc(1.6 * var(--gap))}
   .research{padding-inline:.55rem;font-size:.95rem;gap:.47rem}
   .browser{padding-inline:1rem}
 }
-@media(max-width:315px){.row{grid-template-columns:1fr}.title{max-width:8rem}.family{width:46%;bottom:36%}.free{display:none}.browser{padding:.85rem;gap:.44rem}}
+@media(max-width:315px){.title{max-width:8rem}.family{width:46%;bottom:36%}.free{display:none}.browser{padding:.85rem;gap:.44rem}}
 @media(max-height:710px) and (min-width:316px){
   :root{--gap:.66rem}
   main{padding-block: max(1rem,env(safe-area-inset-top)) max(.8rem,env(safe-area-inset-bottom))}
