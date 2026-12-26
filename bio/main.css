@@ -13,7 +13,7 @@
   --border:#d8dfd7;
   --focus:#126c54;
   --icon:#536762;
-  --blue:#075e99;
+  --blue:#075e99;--red:#cc171a;
   --shadow:0 1px 1px rgb(15 37 21 / .04),0 9px 22px -9px rgb(15 37 21 / .12);
   --line:1px solid var(--border);
   --curve:1.42rem;
@@ -29,7 +29,7 @@
   :root {
     --bg:#101c1a;--ink:#f9f6e8;--copy:#c5d5cd;--card:#192d29;
     --border:#39514a;--surface:#25433a;--accent:#def4d4;
-    --focus:#ffe49c;--icon:#b8cfc8;--blue:#86cbff;
+    --focus:#ffe49c;--icon:#b8cfc8;--blue:#86cbff;--red:#ff6667;
     --shadow:0 2px 16px #00130c45;
   }
 }
@@ -87,6 +87,12 @@ nav{display:grid;gap:var(--gap);margin-top:calc(1.6 * var(--gap))}
 .social{background:var(--card);border:var(--line);border-radius:1.2rem;padding:.94rem 1rem;min-height:4.15rem;font-size:1.04rem}
 .social>svg:first-child{width:1.67rem;height:auto}
 .social .icon-tabler-brand-linkedin{color:var(--blue)}
+.youtube .icon-tabler-brand-youtube{color:var(--red)}
+.youtube{padding-block:.77rem}
+.channel{display:grid;gap:.08rem}
+.channel strong{font-weight:680;line-height:1.22}
+.channel-language{color:var(--copy);font-size:.88rem;font-weight:520}
+
 .social>svg:last-child,.research>svg:last-child{color:var(--icon);width:1.1rem}
 .research{padding:.88rem .94rem;min-height:3.22rem;border-radius:1rem;font-weight:600;color:var(--copy)}
 #status:not(:empty){position:fixed;bottom:max(1.2rem,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);padding:.78rem 1.32rem;border-radius:3rem;background:var(--ink);color:var(--bg);font-weight:640;white-space:nowrap;box-shadow:var(--shadow)}
@@ -107,7 +113,7 @@ nav{display:grid;gap:var(--gap);margin-top:calc(1.6 * var(--gap))}
   .browser{padding-inline:1rem}
 }
 @media(max-width:315px){.title{max-width:8rem}.family{width:46%;bottom:36%}.free{display:none}.browser{padding:.85rem;gap:.44rem}}
-@media(max-height:710px) and (min-width:316px){
+@media(max-height:780px) and (min-width:316px){
   :root{--gap:.66rem}
   main{padding-block: max(1rem,env(safe-area-inset-top)) max(.8rem,env(safe-area-inset-bottom))}
   header{margin-bottom:1.02rem}
