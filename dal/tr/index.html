@@ -34,6 +34,7 @@
     <div class="logo"><img src="../../bio/dal.png" alt="" width="44" height="44">Dal</div>
     <nav>
       <a href="#tour">Nasıl çalışır?</a>
+      <a class="guide-nav" href="#cousins">Kuzenler</a>
       <a class="help" href="https://dalkoy.pages.dev/kullanim?lang=tr">Yardım</a>
       <a class="lang" href="../" hreflang="en" lang="en"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-language" > <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M9 6.371c0 4.418 -2.239 6.629 -5 6.629" /> <path d="M4 6.371h7" /> <path d="M5 9c0 2.144 2.252 3.908 6 4" /> <path d="M12 20l4 -9l4 9" /> <path d="M19.1 18h-6.2" /> <path d="M6.694 3l.793 .582" /> </svg>English</a>
     </nav>
@@ -84,6 +85,32 @@
 <img id="shot-card" width="550" height="1195" src="../art/tr-03-card-3.webp" alt="Torundan anneanneye uzanan bağı gösteren örnek kart" loading="lazy" hidden></div>
         <figcaption>Örnek aile · iPhone</figcaption>
       </figure>
+    </section>
+    <section id="cousins" class="width" aria-labelledby="guide-title">
+      <div class="explain">
+        <h2 id="guide-title">İkinci kuzen kimdir?</h2>
+        <p>Senin çocuğunla kuzeninin çocuğu ikinci kuzendir. Örneğin seninle kuzeninin ortak dedesi, çocuklarınızın büyük dedesidir.</p>
+        <p>Peki kuzeninin çocuğu senin neyin olur? Aranızda bir kuşak fark var. İngilizcede bu ilişkiye “first cousin once removed” denir.</p>
+        <a href="https://dalkoy.pages.dev/?lang=tr">Dal’da örnek aileyi keşfet<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-up-right" > <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></a>
+      </div>
+      <div class="diagram">
+        <div role="group" class="compare" aria-label="Aile ağacında bir bağ seç" hidden>
+          <button type="button" data-kin="1" aria-pressed="false">Kuzenler</button>
+          <button type="button" data-kin="2" aria-pressed="true">İkinci kuzenler</button>
+          <button type="button" data-kin="3" aria-pressed="false">Bir kuşak fark</button>
+        </div>
+        <div class="tree" role="img" aria-label="Gül’ün çocukları Ali ve Ece. Ali’nin kızı Seda, Ece’nin oğlu Can. Seda’nın kızı Eda, Can’ın oğlu Efe.">
+          <div class="root"><span>Gül</span></div>
+          <div class="twigs"><span>Ali</span><span>Ece</span></div>
+          <div class="twigs"><span data-pairs="13">Seda</span><span data-pairs="1">Can</span></div>
+          <div class="twigs"><span data-pairs="2" class="match">Eda</span><span data-pairs="23" class="match">Efe</span></div>
+        </div>
+        <div id="relation" role="status" aria-atomic="true">
+          <p data-note="1" hidden>Seda ile Can kuzen. Seda’nın babası Ali ile Can’ın annesi Ece kardeş.</p>
+          <p data-note="2">Eda ve Efe ikinci kuzen. Eda’nın annesi Seda ile Efe’nin babası Can kuzen.</p>
+          <p data-note="3" hidden>Efe, Seda’nın kuzeni Can’ın oğlu. Seda ile Efe arasında bir kuşak fark var.</p>
+        </div>
+      </div>
     </section>
     <section class="faq width">
       <h2>Başlamadan önce</h2>

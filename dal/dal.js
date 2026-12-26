@@ -38,6 +38,17 @@
   });
   mail.hidden = false;
 
+  const compare = document.querySelector('#cousins .compare');
+  if (compare) {
+    compare.querySelectorAll('button').forEach(choice => choice.addEventListener('click', () => {
+      const pair = choice.dataset.kin;
+      compare.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === choice)));
+      document.querySelectorAll('[data-pairs]').forEach(n => n.classList.toggle('match', n.dataset.pairs.includes(pair)));
+      document.querySelectorAll('[data-note]').forEach(n => n.hidden = n.dataset.note !== pair);
+    }));
+    compare.hidden = false;
+  }
+
   const steps = [...document.querySelectorAll('.step button')];
   for (const step of steps) {
     step.disabled = false;

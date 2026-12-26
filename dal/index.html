@@ -34,6 +34,7 @@
     <div class="logo"><img src="../bio/dal.png" alt="" width="44" height="44">Dal</div>
     <nav>
       <a href="#tour">How it works</a>
+      <a class="guide-nav" href="#cousins">Cousin guide</a>
       <a class="help" href="https://dalkoy.pages.dev/kullanim?lang=en">Help</a>
       <a class="lang" href="tr/" hreflang="tr" lang="tr"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-language" > <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M9 6.371c0 4.418 -2.239 6.629 -5 6.629" /> <path d="M4 6.371h7" /> <path d="M5 9c0 2.144 2.252 3.908 6 4" /> <path d="M12 20l4 -9l4 9" /> <path d="M19.1 18h-6.2" /> <path d="M6.694 3l.793 .582" /> </svg>Türkçe</a>
     </nav>
@@ -84,6 +85,32 @@
 <img id="shot-card" width="550" height="1195" src="art/en-03-card-3.webp" alt="A sample card linking a grandchild to their maternal grandmother" loading="lazy" hidden></div>
         <figcaption>Example family · iPhone</figcaption>
       </figure>
+    </section>
+    <section id="cousins" class="width" aria-labelledby="guide-title">
+      <div class="explain">
+        <h2 id="guide-title">What is a second cousin?</h2>
+        <p>Say you and your first cousin each have a child. Those two children are second cousins. They share a great-grandparent.</p>
+        <p>What about your first cousin’s child? You’re first cousins once removed. “Once removed” means you’re one generation apart.</p>
+        <a href="https://dalkoy.pages.dev/?lang=en">Explore a sample family in Dal<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-up-right" > <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></a>
+      </div>
+      <div class="diagram">
+        <div role="group" class="compare" aria-label="Choose a relationship to highlight" hidden>
+          <button type="button" data-kin="1" aria-pressed="false">First cousins</button>
+          <button type="button" data-kin="2" aria-pressed="true">Second cousins</button>
+          <button type="button" data-kin="3" aria-pressed="false">Once removed</button>
+        </div>
+        <div class="tree" role="img" aria-label="Rose has two children, Anna and Omar. Anna is Maya’s mother. Omar is Ben’s father. Maya is Liv’s mother and Ben is Leo’s father.">
+          <div class="root"><span>Rose</span></div>
+          <div class="twigs"><span>Anna</span><span>Omar</span></div>
+          <div class="twigs"><span data-pairs="13">Maya</span><span data-pairs="1">Ben</span></div>
+          <div class="twigs"><span data-pairs="2" class="match">Liv</span><span data-pairs="23" class="match">Leo</span></div>
+        </div>
+        <div id="relation" role="status" aria-atomic="true">
+          <p data-note="1" hidden>Maya and Ben are first cousins. Their parents are siblings, and Rose is their grandmother.</p>
+          <p data-note="2">Liv and Leo are second cousins. Their parents, Maya and Ben, are first cousins.</p>
+          <p data-note="3" hidden>Maya and Leo are first cousins once removed. Leo is the son of Maya’s first cousin Ben.</p>
+        </div>
+      </div>
     </section>
     <section class="faq width">
       <h2>Before you start</h2>

@@ -157,3 +157,42 @@ footer a{min-height:44px;display:inline-flex;align-items:center}
   .web{gap:.15rem}
   .web svg{display:none}
 }
+
+/* The two branches use example names. The highlighted pair changes locally. */
+#cousins{border-top:1px solid var(--line);padding-block:clamp(2.5rem,6vw,5.5rem);display:grid;grid-template-columns:.86fr 1.14fr;gap:clamp(1.5rem,6vw,6rem);align-items:center}
+.explain p{max-width:41ch;margin-top:1.12rem;text-wrap:pretty}
+.explain a{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;margin-top:1rem}
+.diagram{background:var(--surface);border-radius:var(--radius);padding:clamp(1rem,2.45vw,2rem)}
+.compare{display:flex;gap:.35rem;justify-content:center;flex-wrap:wrap}
+.compare button{padding:.58rem clamp(.54rem,1.05vw,1rem);border-radius:2rem;border:1px solid #adc1aa;font-size:.94rem;min-height:44px;background:var(--white)}
+.compare button[aria-pressed=true]{background:var(--accent);color:white;border-color:transparent}
+.tree{max-width:26rem;margin:1.55rem auto 1.3rem;--stem:1.5rem;--branch:2px solid #779679;--gap:calc(var(--stem) / 2)}
+.tree>div{text-align:center;position:relative;display:flex;justify-content:space-around}
+.tree span{width:min(40%,8rem);line-height:1.26;font-size:1.04rem;font-weight:680;background:var(--white);padding:.52rem .4rem;border-radius:.84rem;border:1px solid #afc2b1;position:relative}
+.tree span.match{background:#ffdc89;border-color:#9e661f;box-shadow:0 0 0 2px #fff8da;font-weight:800}
+.twigs{margin-top:var(--stem)}
+.twigs span:before,.root:after,.root+.twigs:before{content:"";position:absolute}
+.twigs span:before{border-left:var(--branch);bottom:100%;left:calc(50% - 1px);height:calc(var(--stem) + 2px)}
+.root:after{top:100%;border-left:var(--branch);height:var(--gap)}
+.root+.twigs:before{border:var(--branch);border-bottom:0;border-radius:.6rem .6rem 0 0;top:calc(-1 * var(--gap));left:calc(25% - 1px);right:calc(25% - 1px);height:var(--gap)}
+.root+.twigs span:before{display:none}
+#relation{min-height:3em}
+#relation p{text-align:center;margin:auto;color:var(--ink);font-size:1.02rem;max-width:41ch;text-wrap:balance}
+@media(max-width:65rem){
+  #cousins{gap:2rem;grid-template-columns:.85fr 1.15fr}
+  .compare button{font-size:.86rem;padding:.4rem .65rem}
+}
+@media(max-width:49rem){
+  .guide-nav{display:none}
+  #cousins{grid-template-columns:1fr;gap:1.15rem;padding-block:2.5rem}
+  .explain p{margin-top:.8rem}
+  .explain a{margin-top:.65rem}
+  .diagram{border-radius:1.35rem;padding:.88rem .82rem 1.12rem}
+  .compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.34rem}
+  .compare button{font-size:.86rem;line-height:1.17;padding:.42rem .28rem;border-radius:1rem;text-wrap:balance}
+  .tree{--stem:1.24rem;margin-block:1.25rem 1rem}
+  .tree span{font-size:1rem;padding-block:.45rem}
+  #relation{min-height:4.5em}
+  #relation p{font-size:.97rem}
+}
+@media(max-width:22rem){.compare button{font-size:.79rem;padding-inline:.14rem}}
