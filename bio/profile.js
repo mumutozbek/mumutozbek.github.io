@@ -10,7 +10,7 @@
   function setLanguage(turkish) {
     const locale = turkish ? 'tr' : 'en';
     root.lang = locale;
-    document.title = turkish ? 'Mustafa Umut Özbek · Dal, portföy, YouTube ve LinkedIn' : 'Mustafa Umut Özbek · Dal, portfolio, YouTube & LinkedIn';
+    document.title = 'Mustafa Umut Özbek · Nuclear Shift, Dal, ' + (turkish ? 'portföy, YouTube ve LinkedIn' : 'portfolio, YouTube & LinkedIn');
     lang.querySelector('span').textContent = turkish ? 'EN' : 'TR';
     lang.lang = turkish ? 'en' : 'tr';
     lang.setAttribute('aria-label', turkish ? 'EN · English' : 'TR · Türkçe');

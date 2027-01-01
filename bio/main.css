@@ -40,7 +40,7 @@ body{background-color:var(--bg);min-height:100vh;min-height:100dvh;display:flex;
 main{width:min(100%,34.5rem);padding: max(env(safe-area-inset-top),clamp(1rem,4dvh,3rem)) max(env(safe-area-inset-right),clamp(.85rem,4vw,1.5rem)) max(env(safe-area-inset-bottom),clamp(1.5rem,4dvh,3rem)) max(env(safe-area-inset-left),clamp(.85rem,4vw,1.5rem))}
 img,svg{display:block;flex:none;user-select:none}
 img{object-fit:cover;max-width:100%}
-h1,h2,.dalname{font-family:var(--title);font-weight:650;line-height:1.06;letter-spacing:-.038em}
+h1,h2,.appname{font-family:var(--title);font-weight:650;line-height:1.06;letter-spacing:-.038em}
 a,button,input{font:inherit;color:inherit}
 a,button{touch-action:manipulation;-webkit-tap-highlight-color:#a9d29666;cursor:pointer;text-decoration:none}
 button{padding:0;margin:0}
@@ -56,6 +56,7 @@ header{text-align:center;margin-bottom:clamp(1.28rem,3.3dvh,1.94rem)}
 h1{margin-top:1rem;font-size:clamp(1.75rem,7.95vw,2.32rem);text-wrap:balance}
 .app,.portfolio,.social{border-radius:var(--curve);box-shadow:var(--shadow)}
 .app{background:var(--surface);overflow:hidden}
+.app + .app{margin-top:var(--gap)}
 .download,.portfolio{position:relative;isolation:isolate;display:flex;align-items:center;overflow:hidden}
 .download{min-height:clamp(10rem,44vw,12.5rem);color:#fffdf0;background:#113c34;padding:1.38rem clamp(1.05rem,5.2vw,1.59rem)}
 .download:focus-visible,.browser:focus-visible{outline-color:var(--focus);outline-offset:-5px}
@@ -65,8 +66,14 @@ h1{margin-top:1rem;font-size:clamp(1.75rem,7.95vw,2.32rem);text-wrap:balance}
 .download:before{background:linear-gradient(97deg,#103d33 5%,#103d33 31%,#133d35e8 40%,#0f40346b 61%,#0f453507 93%),linear-gradient(0deg,#082e22aa,transparent 60%)}
 .family{position:absolute;bottom:12%;width:52%;height:auto;right:0;z-index:-1;filter:drop-shadow(0 6px 5px #031f2260)}
 .intro{display:grid;gap:.43rem;justify-items:start;align-content:center}
-.dalname{font-size:2.55rem;display:flex;align-items:center;gap:.58rem;padding-top:.18rem}
-.dalname img{width:2.32rem;height:auto;aspect-ratio:1;border-radius:.58rem;margin-top:-.32rem;box-shadow:0 0 0 1px #d3eccb55}
+.appname{font-size:2.55rem;display:flex;align-items:center;gap:.58rem;padding-top:.18rem}
+.appname img{width:2.32rem;height:auto;aspect-ratio:1;border-radius:.58rem;margin-top:-.32rem;box-shadow:0 0 0 1px #d3eccb55}
+.shift .download{background:#03182b}
+.shift .land{width:92%;object-position:86% 15%}
+.shift .download:before{background:linear-gradient(100deg,#03182b 12%,#03182bfa 29%,#03182bc9 46%,#03182b00 69%)}
+.shift .appname{font-size:clamp(1.42rem,7.2vw,2.32rem);text-shadow:0 1px 5px #03182b}
+.shift .appname img{width:1.06em;max-width:2.32rem;border-radius:25%;margin-top:-.13em}
+.shift .title{max-width:10rem;text-wrap:wrap;text-shadow:0 1px 4px #03182b}
 .title {font-size:clamp(.94rem,3.8vw,1.08rem);font-weight:580;line-height:1.21;text-wrap:balance;max-width:11.8rem;color:#fff7dc;text-shadow:0 1px 4px #15382483}
 .store{display:block;margin-top:.75rem}
 .store img{width:auto;height:2.5rem;object-fit:contain}
